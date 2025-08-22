@@ -1,0 +1,124 @@
+:root {
+  --bg: #0b1020;
+  --card: #121933;
+  --text: #ebf1ff;
+  --muted: #8ea0c2;
+  --accent: #6aa3ff;
+  --ring: rgba(106, 163, 255, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: radial-gradient(1200px 600px at 20% -10%, #1a2452 0%, #0b1020 60%)
+      no-repeat,
+    var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 860px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+h1 {
+  margin: 0;
+}
+.tagline {
+  color: var(--muted);
+  margin: 0;
+}
+
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  margin: 18px 0;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+label {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: #0f1530;
+  color: var(--text);
+  outline: none;
+}
+select:focus,
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+.btn {
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #121a3a;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn.primary {
+  background: #1b3b92;
+  border-color: var(--accent);
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.value {
+  font-size: 1.3rem;
+  font-weight: bold;
+  background: #0f1530;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.label {
+  color: var(--muted);
+}
+.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.hidden {
+  display: none;
+}

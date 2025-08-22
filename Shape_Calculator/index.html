@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Shape Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>3D Shape Calculator</h1>
+        <p class="tagline">Calculate Volume & Surface Area</p>
+      </header>
+
+      <section class="card">
+        <div class="field">
+          <label for="shape">Choose a 3D Shape</label>
+          <select id="shape">
+            <option value="cube">Cube</option>
+            <option value="cuboid">Cuboid</option>
+            <option value="sphere">Sphere</option>
+            <option value="cylinder">Cylinder</option>
+            <option value="cone">Cone</option>
+            <option value="pyramid">Square Pyramid</option>
+          </select>
+        </div>
+
+        <form id="inputs" class="grid"></form>
+
+        <div class="actions">
+          <button id="calculate" class="btn primary">Calculate</button>
+          <button id="reset" class="btn">Reset</button>
+        </div>
+      </section>
+
+      <section id="results" class="card results hidden">
+        <h2>Results</h2>
+        <div class="results-grid">
+          <div>
+            <div class="label">Volume</div>
+            <div id="volume" class="value">—</div>
+          </div>
+          <div>
+            <div class="label">Surface Area</div>
+            <div id="surface" class="value">—</div>
+          </div>
+        </div>
+        <p class="note">
+          Units are generic. If you enter cm, results will be in cm³ & cm².
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
